@@ -1,0 +1,41 @@
+{
+  "cff-version": "1.2.0",
+  "type": "dataset",
+  "title": "維也納大學醫學院寡婦與孤兒年金領取簿（約1850–1880；館藏 EPH++74:24） / Pension Payment Register of the Medical Faculty Widows' and Orphans' Society, Vienna (c. 1850–1880) — Wellcome Collection, London",
+  "version": "0.2.0",
+  "message": "Cite the fixed version and source canvas or line identifier.",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "abstract": "Erhebungsbogen der Witwen- und Waisen-Pension is a German printed pension collection and payment register associated with the medical faculty’s widows’ and orphans’ society in Vienna. It is held by Wellcome Collection, London (EPH++74:24); the catalogue estimates publication between 1850 and 1880, and the item has no completed issue date. The front states administrative conditions and documentary confirmation for entitlement and payment; the two inner pages provide blank payment registers. No beneficiary, dates, sums or transactions have been entered. The document supports the history of medicine, professional welfare, survivors’ pensions and medical institutions in nineteenth-century Austria.\n\nThis edition covers both official 7056 × 5823 and 7059 × 5860 canvases, representing four unnumbered physical faces (three independently printed and one blank with reverse show-through). Source-linked JSON preserves the full German printed text, physical line segments, the two five-column forms with 100 unfilled grid cells, and a separate pencil annotation. Diplomatic and reading-order TXT, TEI P5, citation and documentation are included. Two independent AI-assisted source readings were adjudicated against all four faces; no full human double collation, expert review or measured accuracy is claimed.",
+  "keywords": [
+    "醫學史",
+    "History of Medicine",
+    "奧地利醫學史",
+    "Austrian Medical History",
+    "醫學社會史",
+    "Social History of Medicine",
+    "醫學制度",
+    "Medical Institutions",
+    "社會福利",
+    "Social Welfare",
+    "遺屬年金",
+    "Survivors Pensions",
+    "醫療專業",
+    "Medical Profession",
+    "寡婦與孤兒",
+    "Widows and Orphans",
+    "維也納",
+    "Vienna",
+    "十九世紀",
+    "Nineteenth Century",
+    "數位人文",
+    "Digital Humanities"
+  ],
+  "doi": "10.5281/zenodo.25135260",
+  "url": "https://doi.org/10.5281/zenodo.25135260"
+}

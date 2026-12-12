@@ -1,0 +1,529 @@
+{
+  "schema": "antique-trial-transcription/1",
+  "title": "維也納大學醫學院寡婦與孤兒年金領取簿（約1850–1880；館藏 EPH++74:24） / Pension Payment Register of the Medical Faculty Widows' and Orphans' Society, Vienna (c. 1850–1880) — Wellcome Collection, London",
+  "version": "0.2.0",
+  "publication_status": "version-doi-assigned-before-publication",
+  "quality": "all-canvas-image-adjudicated",
+  "human_full_collation": "not-performed",
+  "source": {
+    "title": "Erhebungsbogen der Witwen- und Waisen-Pension aus der medicinischen Witwen- und Waisen-Societäts-Casse für ...",
+    "catalogue": "https://wellcomecollection.org/works/b85ecnux",
+    "manifest": "https://iiif.wellcomecollection.org/presentation/v2/b28573146",
+    "manifest_sha256": "ad386cfaec2f1b9b8c084cd6bf4d334883c32e8ee7708a4b6d9a318dde5e8a76",
+    "institution": "Wellcome Collection, London",
+    "shelfmark": "EPH++74:24",
+    "language": "de"
+  },
+  "pages": [
+    {
+      "id": "https://iiif.wellcomecollection.org/presentation/b28573146/canvases/B28573146_0001.JP2",
+      "label": "[1] 折頁外側：背面 [4]｜封面 [1] / Outer faces 4 and 1",
+      "image_sha256": "369593469a6d5747322eff121f719b768c7cc24ba35160152f38752dc69d96e5",
+      "state": "reviewed",
+      "note": "Left exterior face [4] is unprinted reverse show-through; right front [1] contains title, administrative rule, blank fields and separate pencil annotation.",
+      "columns": [
+        {
+          "id": "p0001-r02-l001",
+          "text": "65880",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 1,
+              "end": 2,
+              "reading": "5",
+              "candidates": [
+                "S"
+              ],
+              "reason": "原尺寸鉛筆號記第二形呈近S形上下曲筆，依數字序列暫讀5，保留字母形候補。"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "annotation",
+          "source_segments": [
+            "65880"
+          ],
+          "segment_joiner": " ",
+          "structural_note": "右上淡鉛筆號記，不是印刷原文，解讀為館藏記號而不併入題名。",
+          "source_region_bbox": [
+            3471,
+            0,
+            7056,
+            5823
+          ],
+          "folio": 1,
+          "region": "right-printed-cover-face-1"
+        },
+        {
+          "id": "p0001-r02-l002",
+          "text": "Erhebungsbogen der Witwen- und Waisen-Pension aus der medicinischen Witwen- und Waisen-Societäts-Casse",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "cover",
+          "source_segments": [
+            "Erhebungsbogen",
+            "der",
+            "Witwen- und Waisen-Pension",
+            "aus der",
+            "medicinischen Witwen- und Waisen-Societäts-Casse"
+          ],
+          "segment_joiner": " ",
+          "structural_note": "題名五行居中分級字號；字母間刻意疏排不插入額外詞間空格；保留各印刷行及複合字連字符。",
+          "source_region_bbox": [
+            3471,
+            0,
+            7056,
+            5823
+          ],
+          "folio": 1,
+          "region": "right-printed-cover-face-1"
+        },
+        {
+          "id": "p0001-r02-l003",
+          "text": "für",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form",
+          "table_cells": {
+            "field_label": "für",
+            "recipient": null
+          },
+          "structural_note": "其右方及下方原來留有寬空白，未寫受領者姓名；未見實填文字，不採背透作值。",
+          "source_region_bbox": [
+            3471,
+            0,
+            7056,
+            5823
+          ],
+          "folio": 1,
+          "region": "right-printed-cover-face-1",
+          "source_segments": [
+            "für"
+          ],
+          "segment_joiner": " "
+        },
+        {
+          "id": "p0001-r02-l004",
+          "text": "Anmerkung. Nur gegen jedesmalige Vorzeigung dieses ämtlichen Erhebungsbogens und gegen Ausstel- lung einer, von der Frau Witwe oder ihrem hiezu eigens bevollmächtigten Geschäftsführer eigen- händig gefertigten Quittung, auf welcher die Bestätigung des Lebens und Witwenstandes der Frau Witwe von Seite des betreffenden Herrn Pfarrers mit dem beigedruckten Pfarrsiegel, welche bei den ausser Wien wohnenden Frauen auch noch von der Ortsobrigkeit bestätigt sein muss, wird die Pension jährlich, vom 10. December angefangen, bei dem jeweiligen Herrn Notar der Societät (oder dessen Stellvertreter) ausgezahlt, weswegen die Percipienten angewiesen werden, diesen Bogen wohl zu verwahren und selben nur ihrem wirklichen Bevollmächtigten, welchen jede ausser Wien wohnende Frau Witwe zu Folge der Statuten zu ernennen und dem Societäts-Ausschusse namhaft zu machen hat, zur Erhebung der Pension jedesmal zu übergeben.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "prose",
+          "source_segments": [
+            "Anmerkung. Nur gegen jedesmalige Vorzeigung dieses ämtlichen Erhebungsbogens und gegen Ausstel-",
+            "lung einer, von der Frau Witwe oder ihrem hiezu eigens bevollmächtigten Geschäftsführer eigen-",
+            "händig gefertigten Quittung, auf welcher die Bestätigung des Lebens und Witwenstandes der Frau",
+            "Witwe von Seite des betreffenden Herrn Pfarrers mit dem beigedruckten Pfarrsiegel, welche bei",
+            "den ausser Wien wohnenden Frauen auch noch von der Ortsobrigkeit bestätigt sein muss, wird",
+            "die Pension jährlich, vom 10. December angefangen, bei dem jeweiligen Herrn Notar der Societät",
+            "(oder dessen Stellvertreter) ausgezahlt, weswegen die Percipienten angewiesen werden, diesen",
+            "Bogen wohl zu verwahren und selben nur ihrem wirklichen Bevollmächtigten, welchen jede ausser",
+            "Wien wohnende Frau Witwe zu Folge der Statuten zu ernennen und dem Societäts-Ausschusse",
+            "namhaft zu machen hat, zur Erhebung der Pension jedesmal zu übergeben."
+          ],
+          "segment_joiner": " ",
+          "structural_note": "原書十個橫排行保留為source_segments，空格串接；第一、二行印出行尾連字符Ausstel-、eigen-，不消去，不把字接成現代拼寫。字距加寬的Herrn Pfarrers、Ortsobrigkeit、jährlich仍照原拼字。",
+          "source_region_bbox": [
+            3471,
+            0,
+            7056,
+            5823
+          ],
+          "folio": 1,
+          "region": "right-printed-cover-face-1",
+          "reading_wrap_join_after_segments": [
+            0,
+            1
+          ],
+          "reading_text": "Anmerkung. Nur gegen jedesmalige Vorzeigung dieses ämtlichen Erhebungsbogens und gegen Ausstellung einer, von der Frau Witwe oder ihrem hiezu eigens bevollmächtigten Geschäftsführer eigenhändig gefertigten Quittung, auf welcher die Bestätigung des Lebens und Witwenstandes der Frau Witwe von Seite des betreffenden Herrn Pfarrers mit dem beigedruckten Pfarrsiegel, welche bei den ausser Wien wohnenden Frauen auch noch von der Ortsobrigkeit bestätigt sein muss, wird die Pension jährlich, vom 10. December angefangen, bei dem jeweiligen Herrn Notar der Societät (oder dessen Stellvertreter) ausgezahlt, weswegen die Percipienten angewiesen werden, diesen Bogen wohl zu verwahren und selben nur ihrem wirklichen Bevollmächtigten, welchen jede ausser Wien wohnende Frau Witwe zu Folge der Statuten zu ernennen und dem Societäts-Ausschusse namhaft zu machen hat, zur Erhebung der Pension jedesmal zu übergeben.",
+          "reading_projection_note": "Only the two source-observed end-of-line word-break hyphens are removed in the reading layer; the faithful text and original physical segments retain both. No spelling modernization."
+        },
+        {
+          "id": "p0001-r02-l005",
+          "text": "Von der Witwen-Societät der hiesigen medicinischen Facultät.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "imprint",
+          "source_segments": [
+            "Von der Witwen-Societät der hiesigen medicinischen Facultät."
+          ],
+          "segment_joiner": " ",
+          "source_region_bbox": [
+            3471,
+            0,
+            7056,
+            5823
+          ],
+          "folio": 1,
+          "region": "right-printed-cover-face-1"
+        },
+        {
+          "id": "p0001-r02-l006",
+          "text": "Wien, am",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form",
+          "source_segments": [
+            "Wien, am"
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "field_label": "Wien, am",
+            "date": null
+          },
+          "structural_note": "am為斜字，日期留白，無數字可錄。",
+          "source_region_bbox": [
+            3471,
+            0,
+            7056,
+            5823
+          ],
+          "folio": 1,
+          "region": "right-printed-cover-face-1"
+        }
+      ]
+    },
+    {
+      "id": "https://iiif.wellcomecollection.org/presentation/b28573146/canvases/B28573146_0002.JP2",
+      "label": "[2] 折頁內側：[2]｜[3] / Inner faces 2 and 3",
+      "image_sha256": "7507a0cb9592f4b58d0df817a1af30568ab2af8e98ffb1cee4943fc3190021c9",
+      "state": "reviewed",
+      "note": "Left face [2], then right face [3], each original five-column blank payment form. Nine interior rules, ten unfilled writing rows (bottom edge open); exact printed headers and null cells in JSON.",
+      "columns": [
+        {
+          "id": "p0002-r01-l001",
+          "text": "Die Pension wurde ausbezahlt",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_segments": [
+            "Die Pension wurde ausbezahlt"
+          ],
+          "segment_joiner": " ",
+          "source_region_bbox": [
+            0,
+            0,
+            3605,
+            5860
+          ],
+          "folio": 2,
+          "region": "left-interior-payment-form-face-2"
+        },
+        {
+          "id": "p0002-r01-l002",
+          "text": "für die Zeit am im Betrage von Unterschrift des Auszahlers Anmerkung",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-heading",
+          "source_segments": [
+            "für die Zeit",
+            "am",
+            "im Betrage von",
+            "Unterschrift des Auszahlers",
+            "Anmerkung"
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "headers": [
+              "für die Zeit",
+              "am",
+              "im Betrage von",
+              "Unterschrift des Auszahlers",
+              "Anmerkung"
+            ],
+            "header_line_segments": [
+              [
+                "für die",
+                "Zeit"
+              ],
+              [
+                "am"
+              ],
+              [
+                "im Betrage von"
+              ],
+              [
+                "Unterschrift",
+                "des Auszahlers"
+              ],
+              [
+                "Anmerkung"
+              ]
+            ],
+            "blank_row_count": 10,
+            "blank_rows": [
+              [
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            ],
+            "horizontal_body_rules": 9,
+            "header_separator_present": true,
+            "bottom_rule_present": false
+          },
+          "structural_note": "Observed five printed columns and nine body separators below the heavy header rule; ten open writing bands, the last lacking a lower printed rule. The first and fourth headers occupy two physical lines; all 50 fields unfilled. Paper fold and reverse show-through are not table text.",
+          "source_region_bbox": [
+            0,
+            0,
+            3605,
+            5860
+          ],
+          "folio": 2,
+          "region": "left-interior-payment-form-face-2"
+        },
+        {
+          "id": "p0002-r02-l001",
+          "text": "Die Pension wurde ausbezahlt",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_segments": [
+            "Die Pension wurde ausbezahlt"
+          ],
+          "segment_joiner": " ",
+          "source_region_bbox": [
+            3468,
+            0,
+            7059,
+            5860
+          ],
+          "folio": 3,
+          "region": "right-interior-payment-form-face-3"
+        },
+        {
+          "id": "p0002-r02-l002",
+          "text": "für die Zeit am im Betrage von Unterschrift des Auszahlers Anmerkung",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "table-heading",
+          "source_segments": [
+            "für die Zeit",
+            "am",
+            "im Betrage von",
+            "Unterschrift des Auszahlers",
+            "Anmerkung"
+          ],
+          "segment_joiner": " ",
+          "table_cells": {
+            "headers": [
+              "für die Zeit",
+              "am",
+              "im Betrage von",
+              "Unterschrift des Auszahlers",
+              "Anmerkung"
+            ],
+            "header_line_segments": [
+              [
+                "für die",
+                "Zeit"
+              ],
+              [
+                "am"
+              ],
+              [
+                "im Betrage von"
+              ],
+              [
+                "Unterschrift",
+                "des Auszahlers"
+              ],
+              [
+                "Anmerkung"
+              ]
+            ],
+            "blank_row_count": 10,
+            "blank_rows": [
+              [
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            ],
+            "horizontal_body_rules": 9,
+            "header_separator_present": true,
+            "bottom_rule_present": false
+          },
+          "structural_note": "Observed five printed columns and nine body separators below the heavy header rule; ten open writing bands, the last lacking a lower printed rule. The first and fourth headers occupy two physical lines; all 50 fields unfilled. Paper fold and reverse show-through are not table text.",
+          "source_region_bbox": [
+            3468,
+            0,
+            7059,
+            5860
+          ],
+          "folio": 3,
+          "region": "right-interior-payment-form-face-3"
+        }
+      ]
+    }
+  ],
+  "version_doi": "10.5281/zenodo.25135260",
+  "concept_doi": "10.5281/zenodo.25135259"
+}
